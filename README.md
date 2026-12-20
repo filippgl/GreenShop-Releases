@@ -2,7 +2,11 @@
 
 Официальный канал подписанных обновлений GreenShop.
 
-## GreenAgent для ПК и Nintendo Switch
+## Загрузки Steam на ПК и Steam Deck
+
+[GreenShop Setup 2.0.10](https://github.com/filippgl/GreenShop-Releases/releases/download/v0.11.31/GreenShop-Setup.exe) устанавливает GreenShop 0.11.31 на Deck и [GreenAgent 1.3.20](https://github.com/filippgl/GreenShop-Releases/releases/download/greenagent-stable/GreenAgent-1.3.20.exe) на ПК. Ход локальной загрузки Steam виден в каталоге, на странице игры и в разделе «Загрузки». Пауза и отмена доступны в Steam. Для нового подключения Google Диска нужна локальная конфигурация OAuth.
+
+## Предыдущий выпуск для ПК и Nintendo Switch
 
 [GreenAgent 1.2.2, GreenAgent NX 0.2.7 и GreenShop Setup 2.0.0](https://github.com/filippgl/GreenShop-Releases/releases/tag/greenagent-stable) позволяют подключить ПК, Steam Deck и Switch к одному Google Диску. Для Nintendo Switch нужна UltraNX. Перед включением переноса между платформами проверьте свои сохранения в обеих играх.
 
