@@ -1,10 +1,10 @@
-# GreenShop для Steam Deck
+# GreenShop для Windows, Steam Deck и Nintendo Switch
 
-Официальный канал подписанных обновлений GreenShop.
+[GreenShop Setup 2.0.11](https://github.com/filippgl/GreenShop-Releases/releases/download/v0.11.45/GreenShop-Setup.exe) устанавливает GreenShop 0.11.45 на Steam Deck и 1.3.36 на ПК. Можно выбрать одно устройство или оба. Для первого подключения Google Диска нужна локальная конфигурация OAuth.
 
-## Загрузки Steam на ПК и Steam Deck
-
-[GreenShop Setup 2.0.10](https://github.com/filippgl/GreenShop-Releases/releases/download/v0.11.31/GreenShop-Setup.exe) устанавливает GreenShop 0.11.31 на Deck и [GreenAgent 1.3.20](https://github.com/filippgl/GreenShop-Releases/releases/download/greenagent-stable/GreenAgent-1.3.20.exe) на ПК. Ход локальной загрузки Steam виден в каталоге, на странице игры и в разделе «Загрузки». Пауза и отмена доступны в Steam. Для нового подключения Google Диска нужна локальная конфигурация OAuth.
+- [Windows 1.3.36](https://github.com/filippgl/GreenShop-Releases/releases/download/greenagent-stable/GreenAgent-1.3.36.exe) доступна отдельно или через «Настройки» → «Проверить обновления».
+- [Steam Deck 0.11.45](https://github.com/filippgl/GreenShop-Releases/releases/tag/v0.11.45) поддерживает потоковую установку и обновление совместимых пакетов через Proton. Для копии игры требуется дополнительное место.
+- [Switch 0.3.47 Preview](https://github.com/filippgl/GreenShop-Releases/releases/tag/greenagent-nx-preview) распространяется отдельно. Перед установкой сохраните резервную копию данных и ознакомьтесь с ограничениями выпуска. Загрузка пакета не гарантирует запуск игры из HOME.
 
 ## Предыдущий выпуск для ПК и Nintendo Switch
 
